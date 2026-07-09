@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* 1. ROOT & GLOBAL OVERFLOW FIX */
+html {
+  scroll-behavior: smooth;
+  /* Prevent horizontal scrolling on mobile/desktop */
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  @apply font-sans;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* The primary fix for your "extra page" issue */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background);
+}
+
+/* 2. INJECT OFFICIAL DESIGN TOKENS */
+@theme {
+  --background: #F0F1F5;
+  --foreground: #1B2EA6;
+  --accent-gold: #FFBA00;
+  
+  --color-brand-base: var(--background);
+  --color-brand-anchor: var(--foreground);
+  --color-brand-gold: var(--accent-gold);
+
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* 3. ANIMATIONS */
+
+/* Subtle Zoom */
+@keyframes subtleZoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.08); }
+}
+
+.animate-subtle-zoom {
+  animation: subtleZoom 10s ease-in-out infinite alternate;
+}
+
+/* Infinite Marquee */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 40s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
