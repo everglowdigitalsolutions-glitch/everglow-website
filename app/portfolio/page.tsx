@@ -670,9 +670,14 @@ const seminarData = [
         }}
         className="bg-white p-4 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300"
       >
-        <video controls className="w-full rounded-xl bg-black mb-4">
-          <source src={video.src} type="video/mp4" />
-        </video>
+        <div className="w-full aspect-video rounded-xl bg-black mb-4 overflow-hidden">
+        <iframe 
+          className="w-full h-full"
+          src={video.url} 
+          title={video.title}
+          allowFullScreen
+        />
+      </div>
         <h3 className="font-bold text-[#1B2EA6] text-center">{video.title}</h3>
       </motion.div>
     ))}
