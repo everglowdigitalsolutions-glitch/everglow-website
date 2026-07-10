@@ -652,9 +652,10 @@ const seminarData = [
 
   <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
     {[
-      { src: "/tes11.mp4", title: "Princess from kenya" },
-      { src: "/tess2.mp4", title: "Grace from kenya" },
-      { src: "/tesss3.mp4", title: "Chika from Nigeria"}
+      { url: "https://www.youtube.com/embed/-RBrRMB7Nm4", title: "Princess from kenya" },
+      { url: "https://www.youtube.com/embed/LPj0U13Xeus", title: "Grace from kenya" },
+      { url: "https://www.youtube.com/embed/14RWNaGOw_M", title: "Chika from Nigeria"}
+
     ].map((video, idx) => (
       <motion.div 
         key={idx}
