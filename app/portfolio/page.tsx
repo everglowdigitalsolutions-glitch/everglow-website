@@ -594,7 +594,12 @@ const seminarData = [
   <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
     {[
       { video: "https://www.youtube.com/embed/uKW7qLCA11E", title: "Live Interview", desc: "Wachuiuri School of mentorship", isLocal: false },
-      { video: "/tv47.mp4", title: "Live TV Interview", desc: "Discussion on start up contest at MKU", isLocal: true },
+      { 
+  video: "https://www.youtube.com/embed/KJv5o_sluOQ?si=DaoUicKuChTQ7Zf1", 
+  title: "Live TV Interview", 
+  desc: "Discussion on start up contest at MKU", 
+  isLocal: false 
+},
       { video: "/human toach.mp4", title: "The GRIND Interview", desc: "Tv47 interview", isLocal: true }
     ].map((item, idx) => (
       <motion.div 
