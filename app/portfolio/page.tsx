@@ -600,7 +600,7 @@ const seminarData = [
   desc: "Discussion on start up contest at MKU", 
   isLocal: false 
 },
-      { video: "/tv47.mp4", title: "The GRIND Interview", desc: "Tv47 interview", isLocal: true }
+      { video: "/human-touch.mp4", title: "The GRIND Interview", desc: "Tv47 interview", isLocal: true }
     ].map((item, idx) => (
       <motion.div 
         key={idx}
